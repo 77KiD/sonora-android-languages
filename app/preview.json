@@ -1,0 +1,17 @@
+{
+ "version": "0.14.6",
+ "apk": "https://github.com/77KiD/sonora-android-languages/releases/download/v0.14.6-preview.248/Sonora-Personal-0.14.6-release.apk",
+ "sha256": "9c479724d33177121ca1c46e73a9b7fe99b3f4e6dddf307255e14dcea8369eb3",
+ "size": 7407056,
+ "build": 248,
+ "commit": "394ff3773db5fd3452fcdd3b4a3d30a425aa33fa",
+ "notes": [
+  "Play Spotify songs with this phone's Soloist alone, without Sonora's own Spotify sign-in (experimental)",
+  "Run Spotify's Soloist on the phone itself (experimental)",
+  "Let commands to Soloist reach it: play, pause and seek no longer fail on the way",
+  "Pair with several computers and pick among them in the device menu",
+  "Hand a song to another phone paired with the same computer",
+  "Pause Spotify when another service's song is picked",
+  "Everything in 0.14.1"
+ ]
+}
