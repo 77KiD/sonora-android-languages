@@ -10,41 +10,41 @@ Sonora 手機版只內建 6 種語言，其他語言是這裡的語言包：在 
 
 | Tag | File | Language | In English | Translated |
 |---|---|---|---|---|
-| `ca` | `ca-catalan.json` | Català | Catalan | 559 / 559 |
-| `cs` | `cs-czech.json` | Čeština | Czech | 559 / 559 |
-| `de` | `de-german.json` | Deutsch | German | 559 / 559 |
-| `fa` | `fa-persian.json` | فارسی | Persian | 559 / 559 |
-| `fr` | `fr-french.json` | Français | French | 559 / 559 |
-| `id` | `id-indonesian.json` | Bahasa Indonesia | Indonesian | 559 / 559 |
-| `it` | `it-italian.json` | Italiano | Italian | 559 / 559 |
-| `pl` | `pl-polish.json` | Polski | Polish | 559 / 559 |
-| `pt-BR` | `pt-BR-portuguese-brazil.json` | Português (Brasil) | Portuguese (Brazil) | 559 / 559 |
-| `pt-PT` | `pt-PT-portuguese-portugal.json` | Português (Portugal) | Portuguese (Portugal) | 559 / 559 |
-| `ru` | `ru-russian.json` | Русский | Russian | 559 / 559 |
-| `sq` | `sq-albanian.json` | Shqip | Albanian | 559 / 559 |
-| `tr` | `tr-turkish.json` | Türkçe | Turkish | 559 / 559 |
-| `uk` | `uk-ukrainian.json` | Українська | Ukrainian | 559 / 559 |
-| `vi` | `vi-vietnamese.json` | Tiếng Việt | Vietnamese | 559 / 559 |
+| `ca` | `ca-catalan.json` | Català | Catalan | 564 / 564 |
+| `cs` | `cs-czech.json` | Čeština | Czech | 564 / 564 |
+| `de` | `de-german.json` | Deutsch | German | 564 / 564 |
+| `fa` | `fa-persian.json` | فارسی | Persian | 564 / 564 |
+| `fr` | `fr-french.json` | Français | French | 564 / 564 |
+| `id` | `id-indonesian.json` | Bahasa Indonesia | Indonesian | 564 / 564 |
+| `it` | `it-italian.json` | Italiano | Italian | 564 / 564 |
+| `pl` | `pl-polish.json` | Polski | Polish | 564 / 564 |
+| `pt-BR` | `pt-BR-portuguese-brazil.json` | Português (Brasil) | Portuguese (Brazil) | 564 / 564 |
+| `pt-PT` | `pt-PT-portuguese-portugal.json` | Português (Portugal) | Portuguese (Portugal) | 564 / 564 |
+| `ru` | `ru-russian.json` | Русский | Russian | 564 / 564 |
+| `sq` | `sq-albanian.json` | Shqip | Albanian | 564 / 564 |
+| `tr` | `tr-turkish.json` | Türkçe | Turkish | 564 / 564 |
+| `uk` | `uk-ukrainian.json` | Українська | Ukrainian | 564 / 564 |
+| `vi` | `vi-vietnamese.json` | Tiếng Việt | Vietnamese | 564 / 564 |
 
 語言對照：
 
 | 代碼 | 檔名 | 語言 | 中文名稱 | 已翻譯 |
 |---|---|---|---|---|
-| `ca` | `ca-catalan.json` | Català | 加泰隆尼亞語 | 559 / 559 |
-| `cs` | `cs-czech.json` | Čeština | 捷克語 | 559 / 559 |
-| `de` | `de-german.json` | Deutsch | 德語 | 559 / 559 |
-| `fa` | `fa-persian.json` | فارسی | 波斯語 | 559 / 559 |
-| `fr` | `fr-french.json` | Français | 法語 | 559 / 559 |
-| `id` | `id-indonesian.json` | Bahasa Indonesia | 印尼語 | 559 / 559 |
-| `it` | `it-italian.json` | Italiano | 義大利語 | 559 / 559 |
-| `pl` | `pl-polish.json` | Polski | 波蘭語 | 559 / 559 |
-| `pt-BR` | `pt-BR-portuguese-brazil.json` | Português (Brasil) | 葡萄牙語（巴西） | 559 / 559 |
-| `pt-PT` | `pt-PT-portuguese-portugal.json` | Português (Portugal) | 葡萄牙語（葡萄牙） | 559 / 559 |
-| `ru` | `ru-russian.json` | Русский | 俄語 | 559 / 559 |
-| `sq` | `sq-albanian.json` | Shqip | 阿爾巴尼亞語 | 559 / 559 |
-| `tr` | `tr-turkish.json` | Türkçe | 土耳其語 | 559 / 559 |
-| `uk` | `uk-ukrainian.json` | Українська | 烏克蘭語 | 559 / 559 |
-| `vi` | `vi-vietnamese.json` | Tiếng Việt | 越南語 | 559 / 559 |
+| `ca` | `ca-catalan.json` | Català | 加泰隆尼亞語 | 564 / 564 |
+| `cs` | `cs-czech.json` | Čeština | 捷克語 | 564 / 564 |
+| `de` | `de-german.json` | Deutsch | 德語 | 564 / 564 |
+| `fa` | `fa-persian.json` | فارسی | 波斯語 | 564 / 564 |
+| `fr` | `fr-french.json` | Français | 法語 | 564 / 564 |
+| `id` | `id-indonesian.json` | Bahasa Indonesia | 印尼語 | 564 / 564 |
+| `it` | `it-italian.json` | Italiano | 義大利語 | 564 / 564 |
+| `pl` | `pl-polish.json` | Polski | 波蘭語 | 564 / 564 |
+| `pt-BR` | `pt-BR-portuguese-brazil.json` | Português (Brasil) | 葡萄牙語（巴西） | 564 / 564 |
+| `pt-PT` | `pt-PT-portuguese-portugal.json` | Português (Portugal) | 葡萄牙語（葡萄牙） | 564 / 564 |
+| `ru` | `ru-russian.json` | Русский | 俄語 | 564 / 564 |
+| `sq` | `sq-albanian.json` | Shqip | 阿爾巴尼亞語 | 564 / 564 |
+| `tr` | `tr-turkish.json` | Türkçe | 土耳其語 | 564 / 564 |
+| `uk` | `uk-ukrainian.json` | Українська | 烏克蘭語 | 564 / 564 |
+| `vi` | `vi-vietnamese.json` | Tiếng Việt | 越南語 | 564 / 564 |
 
 ## Files
 
