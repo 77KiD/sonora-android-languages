@@ -1,6 +1,17 @@
 {
- "version": "0.13.1",
- "apk": "https://github.com/77KiD/sonora-android-languages/releases/download/v0.13.1/Sonora-Personal-0.13.1-release.apk",
- "sha256": "20b6843df806ec6f03e2eef8a273cb1cb66b3630e57392fb9d76ee3dae64c8fe",
- "size": 9528006
+ "version": "0.14.0",
+ "apk": "https://github.com/77KiD/sonora-android-languages/releases/download/v0.14.0/Sonora-Personal-0.14.0-release.apk",
+ "sha256": "ddfed125e5b8546eaff2422adf9d197a0ca2b1b2bfb8a903e277dc56fc72fef7",
+ "size": 9548486,
+ "build": 181,
+ "commit": "fa93418f4fc245c5f2293f6346eeaff6495213fd",
+ "notes": [
+  "Keep the pairing code's verifier on the computer, not the code",
+  "Keep the rotating cookie file encrypted under a Keystore-guarded key",
+  "Choose the lyric services, and ask about a song once",
+  "A switch that stops lyrics being looked up with other services",
+  "Prove the pairing code instead of sending it, and encrypt the link",
+  "What is new, download progress and preview versions in updates",
+  "Play YouTube's best stream as the recording was made"
+ ]
 }
