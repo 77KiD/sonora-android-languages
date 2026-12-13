@@ -5,5 +5,12 @@
  "size": 9548486,
  "build": 192,
  "commit": "62af712bc8fb011d271924b978fba54d5728ce52",
- "notes": []
+ "notes": [
+  "Keep the sort button inside the row when its label is long",
+  "Swiping Sonora away stops what plays and keeps nothing of it",
+  "Do not close a player a call is holding back",
+  "Keep a setting's long value from squeezing its name out of the row",
+  "Know a car that comes back, and keep the clock when a close ends nothing",
+  "Close a player left paused in the background, and give memory back"
+ ]
 }
